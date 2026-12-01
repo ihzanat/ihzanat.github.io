@@ -180,6 +180,12 @@ function Contact() {
     <section id="contact" className="section contact">
       <motion.h3 className="title" {...reveal}>Let's build something</motion.h3>
       <motion.p className="muted sub" {...reveal}>Tell me what you need and I will reply with a plan.</motion.p>
+      <motion.div className="direct" {...reveal}>
+        {profile.whatsapp.map((w) => (
+          <a key={w.num} className="btn" href={`https://wa.me/${w.num}`} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={20} /> WhatsApp {w.label}</a>
+        ))}
+        <a className="btn" href={`mailto:${profile.email}`}><Icon name="mail" size={20} /> {profile.email}</a>
+      </motion.div>
       <motion.form className="form" onSubmit={submit} {...reveal}>
         <div className="row">
           <input name="name" placeholder="Name" required />
@@ -226,7 +232,7 @@ export default function App() {
         <Work />
         <Contact />
       </main>
-      <footer>© {new Date().getFullYear()} {profile.name}. Built with React.</footer>
+      <footer>© {new Date().getFullYear()} {profile.name}.</footer>
     </>
   )
 }

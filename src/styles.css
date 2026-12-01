@@ -124,3 +124,6 @@ footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 7
 .grid > .wide { grid-column: 1 / -1; }
 .modules { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; align-items: center; }
 .modules b { font-weight: 500; font-size: 0.85rem; padding: 5px 14px; border-radius: 999px; background: rgba(124, 92, 255, 0.16); border: 1px solid rgba(124, 92, 255, 0.35); }
+
+.direct { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+.direct .btn svg { color: var(--b); }
