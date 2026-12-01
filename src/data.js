@@ -5,9 +5,8 @@ export const profile = {
   roles: ['Full-Stack Developer', 'Software Consultant', 'Tech Advisor', 'AI Solutions Builder', 'Mobile App Builder'],
   tagline: 'I turn ideas into fast, secure web and mobile products, from database to deployment.',
   about: [
-    'I am a full-stack developer and tech advisor who builds complete products, from the first idea to a live, maintained system. My daily toolkit is Python, Django, FastAPI, React and React Native, backed by PostgreSQL and Redis, and shipped with Docker on AWS, where I am most experienced across many of its services, and on GCP.',
-    'I design the interface, write the REST APIs, model the data, set up servers, SSL and backups, and publish apps to the App Store and Google Play. I also build AI agents that use tools and your own knowledge base, running on Claude or local models.',
-    'As a tech advisor I help teams pick the right tools and architecture, so the technology serves the business and not the other way around.',
+    'My journey through the tech landscape has been both exciting and rewarding. As a full-stack developer, I have crafted elegant solutions using Python, Django, React and more. Beyond coding, I have guided teams as a tech advisor, helping organizations make informed technology decisions.',
+    'I am passionate about creating seamless web applications and delivering high-quality user experiences, and I now build AI agents and automation that put your own data to work. I work across the entire stack: front-end design, APIs, databases, Docker and cloud deployment on AWS and GCP, and App Store and Google Play releases.',
   ],
   linkedin: 'https://www.linkedin.com/in/ihsan-at/',
   x: 'https://x.com/imIhzan',
@@ -35,7 +34,7 @@ export const services = [
 
 export const projects = [
   { title: 'Capital School Bahrain', kind: 'School Ecosystem', cat: 'Portal', feature: true, text: 'Far more than a school website: one platform, one URL, serving a whole suite of portals and internal systems for every department.', modules: ['Website & CMS', 'CRM', 'Career Portal', 'Admissions', 'HR', 'Staff Portal', 'Marketing'], tags: ['Django', 'HTML5', 'JavaScript', 'AWS'], link: 'https://capitalschoolbahrain.com/' },
-  { title: 'Smart BMS Copilot', kind: 'AI Agent', cat: 'AI', feature: true, text: 'An on-premise AI copilot for Schneider EcoStruxure building management systems. It collects live sensor and alarm data over OPC UA, then lets operators ask questions about their building in plain language, with on-demand reports and a simple operations dashboard. Fully air-gapped, with no cloud dependency.', modules: ['Chat over live BMS data', 'OPC UA data collector', 'Alarm tracking', 'On-demand reports', 'Operations dashboard', 'Local LLM (Ollama)', 'Air-gapped'], tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'TimescaleDB', 'OPC UA', 'Ollama'], link: '' },
+  { title: 'Smart BMS Copilot', kind: 'AI Agent', cat: 'AI', feature: true, text: 'An on-premise AI copilot for building management systems (BMS). It collects live sensor and alarm data, then lets operators ask questions about their building in plain language, with automated reports and an operations dashboard. Private by design, with no cloud dependency.', modules: ['Conversational Analytics', 'Live Data Ingestion', 'Alarm Insights', 'Automated Reports', 'Private & On-Premise'], tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'TimescaleDB', 'Ollama'], link: '' },
   { title: 'Resolve', kind: 'Complaints Portal', cat: 'Portal', text: 'Complaint and ticket management with SLA clocks, holiday calendars, staff workflows, branded emails and reports.', tags: ['Django', 'React', 'Docker'], link: 'https://resolve.capitalschoolbahrain.com/' },
   { title: 'CSB Marketplace', kind: 'Marketplace', cat: 'Portal', text: 'Online marketplace for the Capital School community.', tags: ['Django', 'Python'], link: 'https://marketplace.capitalschoolbahrain.com/' },
   { title: 'Directory', kind: 'Directory Platform', cat: 'Web', text: 'Searchable directory platform with listings and admin management.', tags: ['Django', 'React'], link: 'https://dir.doordropp.com/' },
