@@ -2,7 +2,7 @@
 export const profile = {
   name: 'Ihsan A T',
   first: 'Ihsan',
-  roles: ['Full-Stack Developer', 'Software Consultant', 'Tech Advisor', 'Mobile App Builder'],
+  roles: ['Full-Stack Developer', 'Software Consultant', 'Tech Advisor', 'AI Solutions Builder', 'Mobile App Builder'],
   tagline: 'I turn ideas into fast, secure web and mobile products, from database to deployment.',
   about: [
     'I craft web applications with Python, Django, React and React Native, and guide teams as a tech advisor so organizations make informed technology decisions.',
@@ -23,10 +23,12 @@ export const services = [
   { icon: 'cloud', title: 'Hosting & Deployment', text: 'AWS, Docker, domains, DNS, SSL, server config, backups and monitoring.' },
   { icon: 'cart', title: 'E-Commerce (Shopify)', text: 'Store setup, themes, apps, SEO and responsive, secure checkout.' },
   { icon: 'chart', title: 'Digital Marketing', text: 'Meta & Google Ads, pixel retargeting, Search Console, Analytics and Business Profile.' },
+  { icon: 'brain', title: 'AI Agents & Automation', text: 'Custom AI copilots with tool use and RAG over your own data, running on Claude or local LLMs, with live streaming UIs.' },
   { icon: 'spark', title: 'Tech Advisory', text: 'Architecture reviews, tool selection and roadmaps for teams and founders.' },
 ]
 
 export const projects = [
+  { title: 'BMS Copilot', kind: 'AI Agent · Izado Works', cat: 'AI', feature: true, text: 'An AI copilot for Building Management System quotations. It reasons step by step, looks up and searches the product catalog, checks compatibility, calculates prices and answers from a knowledge base, streaming every step live.', modules: ['ReAct agent loop', 'Product lookup & search', 'Compatibility check', 'Price calculator', 'RAG knowledge base', 'Live streaming chat', 'Claude or local Ollama'], tags: ['FastAPI', 'Python', 'React', 'Anthropic Claude', 'Ollama', 'RAG', 'SSE'], link: '' },
   { title: 'Capital School Bahrain', kind: 'School Ecosystem', cat: 'Portal', feature: true, text: 'Far more than a school website: one platform, one URL, serving a whole suite of portals and internal systems for every department.', modules: ['Website & CMS', 'CRM', 'Career Portal', 'Admissions', 'HR', 'Staff Portal', 'Marketing'], tags: ['Django', 'HTML5', 'JavaScript', 'AWS'], link: 'https://capitalschoolbahrain.com/' },
   { title: 'Resolve', kind: 'Complaints Portal', cat: 'Portal', text: 'Complaint and ticket management with SLA clocks, holiday calendars, staff workflows, branded emails and reports.', tags: ['Django', 'React', 'Docker'], link: 'https://resolve.capitalschoolbahrain.com/' },
   { title: 'CSB Marketplace', kind: 'Marketplace', cat: 'Portal', text: 'Online marketplace for the Capital School community.', tags: ['Django', 'Python'], link: 'https://marketplace.capitalschoolbahrain.com/' },
@@ -45,7 +47,7 @@ export const stack = ['Python', 'Django', 'DRF', 'React', 'React Native', 'TypeS
 
 export const stats = [
   { n: 9, suffix: '+', label: 'Live projects' },
-  { n: 9, suffix: '', label: 'Services' },
+  { n: 10, suffix: '', label: 'Services' },
   { n: 3, suffix: '', label: 'Web · iOS · Android' },
 ]
 

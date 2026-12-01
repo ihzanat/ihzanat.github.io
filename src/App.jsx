@@ -88,7 +88,7 @@ function About() {
     <section id="about" className="section about">
       <motion.div className="photo-wrap" {...reveal}>
         <div className="photo-ring" />
-        <img src="./ihsan.jpg" alt={profile.name} loading="lazy" />
+        <img src="./ihsan-2026.jpg" alt={profile.name} loading="lazy" />
       </motion.div>
       <div>
         <motion.h3 className="title" {...reveal}>About me</motion.h3>
@@ -143,9 +143,9 @@ function Work() {
       <motion.div layout className="grid">
         {list.map((p) => (
           <motion.div layout key={p.title} className={p.feature ? 'wide' : ''} initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35 }}>
-            <Glow as="a" className="card project" href={p.link} target="_blank" rel="noreferrer">
+            <Glow as={p.link ? 'a' : 'div'} className="card project" {...(p.link ? { href: p.link, target: '_blank', rel: 'noreferrer' } : {})}>
               <span className="kind mono">{p.kind}</span>
-              <h4>{p.title} <Icon name="arrow" size={18} /></h4>
+              <h4>{p.title} {p.link && <Icon name="arrow" size={18} />}</h4>
               <p>{p.text}</p>
               {p.modules && <div className="modules">{p.modules.map((m) => <b key={m}>{m}</b>)}</div>}
               <div className="tags">{p.tags.map((t) => <em key={t}>{t}</em>)}</div>
