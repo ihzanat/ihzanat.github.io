@@ -142,11 +142,12 @@ function Work() {
       </motion.div>
       <motion.div layout className="grid">
         {list.map((p) => (
-          <motion.div layout key={p.title} initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35 }}>
+          <motion.div layout key={p.title} className={p.feature ? 'wide' : ''} initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35 }}>
             <Glow as="a" className="card project" href={p.link} target="_blank" rel="noreferrer">
               <span className="kind mono">{p.kind}</span>
               <h4>{p.title} <Icon name="arrow" size={18} /></h4>
               <p>{p.text}</p>
+              {p.modules && <div className="modules">{p.modules.map((m) => <b key={m}>{m}</b>)}</div>}
               <div className="tags">{p.tags.map((t) => <em key={t}>{t}</em>)}</div>
             </Glow>
           </motion.div>

@@ -60,7 +60,7 @@ img { max-width: 100%; display: block; }
 /* About */
 .about { display: grid; grid-template-columns: 300px 1fr; gap: 56px; align-items: center; }
 .photo-wrap { position: relative; width: 100%; aspect-ratio: 1; }
-.photo-wrap img { width: 100%; height: 100%; object-fit: cover; border-radius: 28px; position: relative; z-index: 1; }
+.photo-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; border-radius: 28px; position: relative; z-index: 1; }
 .photo-ring { position: absolute; inset: -4px; border-radius: 32px; background: var(--grad); filter: blur(18px); opacity: 0.55; animation: spin 8s linear infinite; }
 @keyframes spin { 50% { opacity: 0.25; transform: scale(1.04) rotate(2deg); } }
 .stats { display: flex; gap: 36px; margin-top: 26px; flex-wrap: wrap; }
@@ -120,3 +120,7 @@ footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 7
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+.grid > .wide { grid-column: 1 / -1; }
+.modules { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; align-items: center; }
+.modules b { font-weight: 500; font-size: 0.85rem; padding: 5px 14px; border-radius: 999px; background: rgba(124, 92, 255, 0.16); border: 1px solid rgba(124, 92, 255, 0.35); }

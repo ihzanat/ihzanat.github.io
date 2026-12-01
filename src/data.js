@@ -27,12 +27,15 @@ export const services = [
 ]
 
 export const projects = [
+  { title: 'Capital School Bahrain', kind: 'School Ecosystem', cat: 'Portal', feature: true, text: 'Far more than a school website: one platform, one URL, serving a whole suite of portals and internal systems for every department.', modules: ['Website & CMS', 'CRM', 'Career Portal', 'Admissions', 'HR', 'Staff Portal', 'Marketing'], tags: ['Django', 'HTML5', 'JavaScript', 'AWS'], link: 'https://capitalschoolbahrain.com/' },
+  { title: 'Resolve', kind: 'Complaints Portal', cat: 'Portal', text: 'Complaint and ticket management with SLA clocks, holiday calendars, staff workflows, branded emails and reports.', tags: ['Django', 'React', 'Docker'], link: 'https://resolve.capitalschoolbahrain.com/' },
+  { title: 'CSB Marketplace', kind: 'Marketplace', cat: 'Portal', text: 'Online marketplace for the Capital School community.', tags: ['Django', 'Python'], link: 'https://marketplace.capitalschoolbahrain.com/' },
+  { title: 'Directory', kind: 'Directory Platform', cat: 'Web', text: 'Searchable directory platform with listings and admin management.', tags: ['Django', 'React'], link: 'https://dir.doordropp.com/' },
   { title: 'iShout', kind: 'Platform', cat: 'Web', text: 'Connect with your favorite celebrities, with multiple modules for a smooth user experience.', tags: ['Python', 'Django', 'DRF', 'React', 'PostgreSQL', 'AWS'], link: 'https://ishout.io/' },
   { title: 'iShout Talent', kind: 'Mobile App', cat: 'Mobile', text: 'User-friendly cross-platform app with API integration, shipped to the stores.', tags: ['React Native', 'Postman', 'Xcode', 'Android Studio'], link: 'https://play.google.com/store/apps/details?id=com.ishouttalent&hl=en_SG' },
   { title: 'WizWatch', kind: 'Monitoring', cat: 'Web', text: 'All emergency notifications in one app, delivered via WhatsApp, Telegram, iMessage and email through a proxy mail server.', tags: ['Django', 'JavaScript', 'SQLite', 'AppleScript'], link: 'https://wizardengineering.co/wizwatch/' },
   { title: 'DoorDropp', kind: 'E-Commerce', cat: 'Web', text: 'Platform where local businesses receive orders and delivery agents manage deliveries.', tags: ['Django', 'jQuery', 'PostgreSQL'], link: 'https://doordropp.com/' },
   { title: 'Shop Bader Al Safar', kind: 'Fashion Store', cat: 'Shopify', text: 'Custom-themed store for a celebrity brand, built for speed, SEO and responsiveness.', tags: ['Shopify', 'SEO'], link: 'https://shopbaderalsafar.com/' },
-  { title: 'Capital School Bahrain', kind: 'School Website', cat: 'Web', text: 'Dynamic website with CRM, CMS and modules for HR, admissions and other departments.', tags: ['Django', 'HTML5', 'AWS'], link: 'https://capitalschoolbahrain.com/' },
   { title: 'MECOS Bahrain', kind: 'Business Website', cat: 'Web', text: 'Business website with CRM, CMS and marketing modules.', tags: ['Django', 'JavaScript'], link: 'https://mecosbh.com/' },
   { title: 'Webster Solutions', kind: 'Business Website', cat: 'Web', text: 'Corporate site with CRM, CMS and marketing modules.', tags: ['Django', 'jQuery'], link: 'https://webstersolution.com/' },
   { title: 'Al Safar Group', kind: 'Business Website', cat: 'Web', text: 'Static site with ongoing updates, security and backups.', tags: ['WordPress', 'PHP'], link: 'https://alsafargroup.com/' },
