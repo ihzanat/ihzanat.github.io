@@ -5,8 +5,8 @@ export const profile = {
   roles: ['Full-Stack Developer', 'Software Consultant', 'Tech Advisor', 'AI Solutions Builder', 'Mobile App Builder'],
   tagline: 'I turn ideas into fast, secure web and mobile products, from database to deployment.',
   about: [
-    'My journey through the tech landscape has been both exciting and rewarding. As a full-stack developer, I have crafted elegant solutions using Python, Django, React and more. Beyond coding, I have guided teams as a tech advisor, helping organizations make informed technology decisions.',
-    'I am passionate about creating seamless web applications and delivering high-quality user experiences, and I now build AI agents and automation that put your own data to work. I work across the entire stack: front-end design, APIs, databases, Docker and cloud deployment on AWS and GCP, and App Store and Google Play releases.',
+    'I craft web and mobile applications with Python, Django, React and React Native, and build AI agents that put your own data to work. I also guide teams as a tech advisor, so organizations make informed technology decisions.',
+    'I work across the whole stack: design, APIs and databases, then hosting, security and scaling, so what we launch stays fast and reliable as your business grows. I also take care of app store releases.',
   ],
   linkedin: 'https://www.linkedin.com/in/ihsan-at/',
   x: 'https://x.com/imIhzan',
@@ -20,6 +20,7 @@ export const profile = {
 }
 
 export const services = [
+  { icon: 'brain', title: 'AI Agents & Automation', text: 'Custom AI copilots with tool use and RAG over your own data, running on Claude or local LLMs, with live streaming UIs.' },
   { icon: 'globe', title: 'Web Apps', text: 'Django + DRF back-ends and React front-ends, PostgreSQL schemas, auth and optimized queries.' },
   { icon: 'phone', title: 'Mobile Apps', text: 'React Native for iOS & Android: real-time chat, payments, push, and store releases.' },
   { icon: 'building', title: 'Business Websites & Portals', text: 'Custom CRM, CMS and staff portals for admin, HR, admissions and marketing.' },
@@ -28,7 +29,6 @@ export const services = [
   { icon: 'cloud', title: 'Hosting & Deployment', text: 'Deep AWS experience across many services, plus GCP. Docker, Nginx, Apache and Caddy, domains, DNS, SSL, backups and monitoring.' },
   { icon: 'cart', title: 'E-Commerce (Shopify)', text: 'Store setup, themes, apps, SEO and responsive, secure checkout.' },
   { icon: 'chart', title: 'Digital Marketing', text: 'Meta & Google Ads, pixel retargeting, Search Console, Analytics and Business Profile.' },
-  { icon: 'brain', title: 'AI Agents & Automation', text: 'Custom AI copilots with tool use and RAG over your own data, running on Claude or local LLMs, with live streaming UIs.' },
   { icon: 'spark', title: 'Tech Advisory', text: 'Architecture reviews, tool selection and roadmaps for teams and founders.' },
 ]
 
