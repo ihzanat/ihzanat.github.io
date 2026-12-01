@@ -2,7 +2,7 @@
 export const profile = {
   name: 'Ihsan A T',
   first: 'Ihsan',
-  roles: ['Full-Stack Developer', 'Software Consultant', 'Tech Advisor', 'AI Solutions Builder', 'Mobile App Builder'],
+  roles: ['Full-Stack Developer', 'Software Consultant', 'Tech Advisor', 'AI Solutions Architect', 'Mobile App Builder'],
   tagline: 'I turn ideas into fast, secure web and mobile products, from database to deployment.',
   about: [
     'I craft web and mobile applications with Python, Django, React and React Native, and build AI agents that put your own data to work. I also guide teams as a tech advisor, so organizations make informed technology decisions.',
@@ -33,7 +33,7 @@ export const services = [
 ]
 
 export const projects = [
-  { title: 'Capital School Bahrain', kind: 'School Ecosystem', cat: 'Portal', feature: true, text: 'Far more than a school website: one platform, one URL, serving a whole suite of portals and internal systems for every department.', modules: ['Website & CMS', 'CRM', 'Career Portal', 'Admissions', 'HR', 'Staff Portal', 'Marketing'], tags: ['Django', 'HTML5', 'JavaScript', 'AWS'], link: 'https://capitalschoolbahrain.com/' },
+  { title: 'Capital School Bahrain', kind: 'School Ecosystem', cat: 'Portal', feature: true, text: 'Far more than a school website: one platform serving a whole suite of portals and internal systems for every department.', modules: ['Website & CMS', 'CRM', 'Career Portal', 'Admissions', 'HR', 'Staff Portal', 'Marketing'], tags: ['Django', 'HTML5', 'JavaScript', 'AWS'], link: 'https://capitalschoolbahrain.com/' },
   { title: 'Smart BMS Copilot', kind: 'AI Agent', cat: 'AI', feature: true, text: 'An on-premise AI copilot for building management systems (BMS). It collects live sensor and alarm data, then lets operators ask questions about their building in plain language, with automated reports and an operations dashboard. Private by design, with no cloud dependency.', modules: ['Conversational Analytics', 'Live Data Ingestion', 'Alarm Insights', 'Automated Reports', 'Private & On-Premise'], tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'TimescaleDB', 'Ollama'], link: '' },
   { title: 'Resolve', kind: 'Complaints Portal', cat: 'Portal', text: 'Complaint and ticket management with SLA clocks, holiday calendars, staff workflows, branded emails and reports.', tags: ['Django', 'React', 'Docker'], link: 'https://resolve.capitalschoolbahrain.com/' },
   { title: 'CSB Marketplace', kind: 'Marketplace', cat: 'Portal', text: 'Online marketplace for the Capital School community.', tags: ['Django', 'Python'], link: 'https://marketplace.capitalschoolbahrain.com/' },
